@@ -23,6 +23,17 @@ Challenge yourself by choosing a difficulty level and trying to guess the random
 - ♻️ Reset the entire game and start fresh.
 - 🚫 Input validation to prevent invalid guesses.
 
+## 🎮 How to Play
+
+1. Choose your preferred difficulty level.
+2. Enter a number between 1 and 100.
+3. Click **Submit** to check your guess.
+4. Follow the feedback to find the correct number.
+5. Try to guess the number before running out of attempts!
+
+## Try the game yourself
+https://kkattu.github.io/GuessingGame/
+
 ## 🛠️ Technologies Used
 
 - HTML5
@@ -48,14 +59,6 @@ cd GuessingGame
 Open `index.html` in your preferred web browser.
 
 No additional installations or dependencies are required.
-
-## 🎮 How to Play
-
-1. Choose your preferred difficulty level.
-2. Enter a number between 1 and 100.
-3. Click **Submit** to check your guess.
-4. Follow the feedback to find the correct number.
-5. Try to guess the number before running out of attempts!
 
 ## 👩‍💻 Author
 
