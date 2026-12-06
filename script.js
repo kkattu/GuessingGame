@@ -140,13 +140,13 @@ if (guess===randomNumber){
     break;
 }
 else if(guess<randomNumber){
-    feedbackElement.innerHTML="Too low :(...Try again!. Number of attempts left: " + attempts;
+    feedbackElement.innerHTML="Too low :(...Try again! Number of attempts left: " + attempts;
     feedbackElement.style.color="red";
     break;
     
 }
 else {
-        feedbackElement.innerHTML="Too high :(...Try again!. Number of attempts left: " + attempts;
+        feedbackElement.innerHTML="Too high :(...Try again! Number of attempts left: " + attempts;
         feedbackElement.style.color="red";
         break;
 }
