@@ -5,10 +5,9 @@ A simple and interactive number guessing game built with **HTML, CSS and JavaScr
 Challenge yourself by choosing a difficulty level and trying to guess the randomly generated number between 1 and 100!
 
 ## 📸 Screenshots
-
-screenshots/default.png
-screenshots/right_guess.png
-screenshots/wrong_guess.png
+![Guessing Game](screenshots/default.png)
+![Right Guess](screenshots/right_guess.png)
+![Wrong Guess](screenshots/wrong_guess.png)
 
 ## ✨ Features
 
