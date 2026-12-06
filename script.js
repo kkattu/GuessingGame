@@ -2,7 +2,7 @@ let randomNumber;
 let attempts;
 let lastGuess = null;
 let wins = 0;
-let loses = 0;
+let losses = 0;
 
 
 
@@ -85,9 +85,9 @@ function resetGame() {
     if(ans){
     resetRound();
     wins=0;
-    loses=0;
+    losses=0;
     document.getElementById("wins").innerHTML = "Wins: " + wins;
-    document.getElementById("loses").innerHTML = "Loses: " + loses;
+    document.getElementById("losses").innerHTML = "Losses: " + losses;
     }
 
 }
@@ -146,9 +146,9 @@ else {
 if(attempts==0){
     feedbackElement.innerHTML="The correct answer was " + randomNumber;
     feedbackElement.style.color="red";
-    loses++;
+    losses++;
     document.getElementById("feedback2").innerHTML = "Better luck next time!";
-    document.getElementById("loses").innerHTML= "Loses: " + loses;
+    document.getElementById("losses").innerHTML= "Losses: " + losses;
 
 }
   
