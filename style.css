@@ -1,0 +1,135 @@
+
+.container {
+    border-radius: 10px;
+    width: 700px;
+    height: 500px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 0 0 0;
+    background-color: thistle;
+    color: indigo;
+    font-size: large;
+
+}
+
+.levels {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.score{
+    position: relative;
+    right: 0px;
+    top: 0px;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 10px;
+    padding-right: 15px;
+    font-weight: bold;
+    width: 150px;
+    margin-left: auto;
+    border: 1px dashed;
+    
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.submit{
+    background-color: indigo;
+    color: thistle;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+.submit:hover{
+    background-color: #2A0047 ;
+    box-shadow: 0 8px 10px 0 rgba(0, 0, 0, 0.6)
+}
+
+.level {
+    color: white;
+    border: 1px solid white;
+    border-radius: 5px;
+    cursor: pointer;
+    height: 30px;
+}
+
+.level:hover{
+    box-shadow: 0 8px 10px 0 rgba(0, 0, 0, 0.6);
+    
+}
+
+.level:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#resetgame {
+    position: fixed;
+    bottom: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#newround{
+    position: absolute;
+    bottom: 25%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+
+.reset{
+    background-color: indigo;
+    height: 40px;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+
+
+.reset:hover{
+    box-shadow: 0 8px 10px 0 rgba(0, 0, 0, 0.6);
+    background-color: #2A0047;
+    border: 1px solid white;
+    content: "This won't reset your score";
+
+}
+
+#easy {
+    background-color: green;
+}
+
+#medium {
+    background-color: orange;
+}
+
+#hard {
+    background-color: red;
+}
+
+#superhard {
+    background-color:darkred;
+}
+
+#guess {
+    color: indigo;
+    border: 1px solid indigo;
+    border-radius: 7px;
+}
+
+#feedback2 {
+    font-style: italic;
+}

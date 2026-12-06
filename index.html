@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body style="background-color:#E6DAE6;">
+    <div class="container">
+    <div class="score">
+        <p id="loses">Loses: 0</p>
+        <p id="wins">Wins: 0</p>
+    </div>
+      <h1>Guessing Game</h1>
+      <p>1. Choose the level of difficulty</p>
+      <div class="levels">
+      <button class="level" onclick="easy()" id="easy">Easy</button>
+      <button class="level" onclick="medium()" id="medium">Medium</button>
+      <button class="level" onclick="hard()" id="hard">Hard</button>
+      <button class="level" onclick="superhard()" id="superhard">Super Hard</button>
+      </div>
+      <p id="dlvl"></p>
+      <p>2. Guess a number between 1 and 100 </p>
+      <input type="number" id="guess"/>
+      <button class="submit" id="submit" onclick="checkGuess()">Submit</button>
+      <p id="feedback"></p>
+      <p id="feedback2"></p>
+      <button class="reset" id="newround" onclick="resetRound()" title="Reset the current round without losing your score!">Start New Round</button>
+      <button class="reset" id="resetgame" onclick="resetGame()" title="Start a new game and reset all your scores!">Reset Game</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
