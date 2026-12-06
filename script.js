@@ -19,26 +19,36 @@ function easy(){
     attempts = 20;
     diff_level.innerHTML="You have 20 attempts!";
     enableInput();
+    document.getElementById("medium").disabled = true;
+    document.getElementById("hard").disabled = true;
+    document.getElementById("superhard").disabled = true;
 }
 
 function medium() {
     attempts=10;
     diff_level.innerHTML="You have 10 attempts!";
     enableInput();
-
+    document.getElementById("easy").disabled = true;
+    document.getElementById("hard").disabled = true;
+    document.getElementById("superhard").disabled = true;
 }
 
 function hard() {
     attempts = 5;
     diff_level.innerHTML="You have 5 attempts!";
     enableInput();
-
+    document.getElementById("easy").disabled = true;
+    document.getElementById("medium").disabled = true;
+    document.getElementById("superhard").disabled = true;
 }
 
 function superhard(){
     attempts = 3 ;
     diff_level.innerHTML="You have 3 attempts!";
     enableInput();
+    document.getElementById("easy").disabled = true;
+    document.getElementById("medium").disabled = true;
+    document.getElementById("hard").disabled = true;
 }
 
 function disableLevels() {
@@ -93,7 +103,6 @@ function resetGame() {
 }
     
 function checkGuess(){
-disableLevels();
   
 let inputElement = document.getElementById("guess");
 let feedbackElement= document.getElementById("feedback");
